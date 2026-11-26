@@ -66,7 +66,7 @@ GRAINS output is noisy.  GRAINS uses filtered PWM to output sound, and filtered 
 | Voice       | MJQ              | Beats              | Multilevel    |         |                  |               |
 | Chordal     | Beep             | Geiger             | Stochastic    |         |                  |               |
 | Byte        | Trajectory       | Pulses             | Switchblade   |         |                  |               |
-| Evolution   |                  | Divvy              | Memoir        |         |                  |               |
+| Evolution   | 808-M            | Divvy              | Memoir        |         |                  |               |
 | Oration     |                  | Multiple           | Arp           |         |                  |               |
 | Oration 2   |                  | Respite            | Slowpoke      |         |                  |               |
 | Fold        |                  | Iterate            |               |         |                  |               |
@@ -74,9 +74,16 @@ GRAINS output is noisy.  GRAINS uses filtered PWM to output sound, and filtered 
 | Crackle     |                  | Offshoot           |               |         |                  |               |
 | Super       |                  |                    |               |         |                  |               |
 
+## NEW: 808-M
+
+A MIDI-controlled version of 808, namely a drum, chord, and loop sampler for up to 8 samples, all of which can be controlled by independent MIDI notes.  Uses the same samples as 808 (go to 808 to get some good samples).
+
+Status: Working except for FORMAT_10, which appears to have some bugs.
+
 ## NEW: Slowpoke
 
 A very, very, very  slow loopable AR envelope with random options.
+
 
 Status: Working
 
