@@ -80,12 +80,6 @@ A MIDI-controlled version of 808, namely a drum, chord, and loop sampler for up 
 
 Status: Working except for FORMAT_10, which appears to have some bugs.
 
-## NEW: Slowpoke
-
-A very, very, very  slow loopable AR envelope with random options.
-
-
-Status: Working
 
 ## 808
 
@@ -418,6 +412,10 @@ Status: Working. But you'll probably find programming TRIQ164 this way to be ann
 A step sequencer with 8 patterns, each of which can have up to 16 steps (8 is typical), including rests.  You can select the gate length, increment through patterns or select them manually, and edit all the steps entirely from the knobs on the GRAINS.  
 
 Status: Working.  It's quite fiddly because there are only three knobs, but it's doable.  16 steps is particularly fiddly, perhaps not worth the effort.  But 8 works great.
+
+## Slowpoke
+
+A very, very, very  slow loopable AR envelope with random options.
 
 ## Spectacle (V2 Only)
 
